@@ -1,0 +1,5 @@
+streamlit
+google-cloud-aiplatform
+vertexai
+google-api-python-client
+google-cloud-vision
